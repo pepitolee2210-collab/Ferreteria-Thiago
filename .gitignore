@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# screenshots and temp files
+*.png
+!public/**/*.png
+!public/*.png
+.claude/
+.playwright-mcp/
+generate_placeholders.py
